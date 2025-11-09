@@ -1,0 +1,586 @@
+a{
+  "H&M": {
+    "women": {
+      "XXS": { "bust": 30, "waist": 23, "hips": 32 },
+      "XS": { "bust": 32, "waist": 25, "hips": 34 },
+      "S": { "bust": 34, "waist": 27, "hips": 36 },
+      "M": { "bust": 38, "waist": 31, "hips": 40 },
+      "L": { "bust": 42, "waist": 35, "hips": 44 },
+      "XL": { "bust": 45, "waist": 38, "hips": 47 },
+      "2XL": { "bust": 48, "waist": 41, "hips": 50 },
+      "3XL": { "bust": 51, "waist": 44, "hips": 53 }
+    },
+    "men": {
+      "XXS": { "bust": 32, "waist": 26 },
+      "XS": { "bust": 34, "waist": 28 },
+      "S": { "bust": 36, "waist": 30 },
+      "M": { "bust": 39, "waist": 33 },
+      "L": { "bust": 42, "waist": 36 },
+      "XL": { "bust": 45, "waist": 39 },
+      "2XL": { "bust": 48, "waist": 42 },
+      "3XL": { "bust": 51, "waist": 45 }
+    },
+    "unisex": {
+      "XXS": { "bust": 31, "waist": 25 },
+      "XS": { "bust": 33, "waist": 27 },
+      "S": { "bust": 35, "waist": 29 },
+      "M": { "bust": 38, "waist": 32 },
+      "L": { "bust": 41, "waist": 35 },
+      "XL": { "bust": 44, "waist": 38 },
+      "2XL": { "bust": 47, "waist": 41 },
+      "3XL": { "bust": 50, "waist": 44 }
+    }
+  },
+  "Adidas": {
+    "women": {
+      "XXS": { "bust": 30, "waist": 24, "hips": 33 },
+      "XS": { "bust": 32, "waist": 26, "hips": 35 },
+      "S": { "bust": 34, "waist": 28, "hips": 38 },
+      "M": { "bust": 37, "waist": 31, "hips": 41 },
+      "L": { "bust": 40, "waist": 34, "hips": 44 },
+      "XL": { "bust": 43, "waist": 37, "hips": 47 },
+      "2XL": { "bust": 46, "waist": 40, "hips": 50 },
+      "3XL": { "bust": 49, "waist": 43, "hips": 53 }
+    },
+    "men": {
+      "XS": { "bust": 33, "waist": 27 },
+      "S": { "bust": 35, "waist": 30 },
+      "M": { "bust": 38, "waist": 32 },
+      "L": { "bust": 42, "waist": 36 },
+      "XL": { "bust": 46, "waist": 40 },
+      "2XL": { "bust": 50, "waist": 44 },
+      "3XL": { "bust": 54, "waist": 48 }
+    },
+    "unisex": {
+      "XXS": { "bust": 31, "waist": 25 },
+      "XS": { "bust": 33, "waist": 27 },
+      "S": { "bust": 35, "waist": 29 },
+      "M": { "bust": 38, "waist": 32 },
+      "L": { "bust": 41, "waist": 35 },
+      "XL": { "bust": 44, "waist": 38 },
+      "2XL": { "bust": 47, "waist": 41 },
+      "3XL": { "bust": 50, "waist": 44 }
+    },
+    "footwear_women": {
+      "US 5": { "footLength": 22 },
+      "US 5.5": { "footLength": 22.5 },
+      "US 6": { "footLength": 23 },
+      "US 6.5": { "footLength": 23.5 },
+      "US 7": { "footLength": 24 },
+      "US 7.5": { "footLength": 24.5 },
+      "US 8": { "footLength": 25 },
+      "US 8.5": { "footLength": 25.5 },
+      "US 9": { "footLength": 26 },
+      "US 9.5": { "footLength": 26.5 },
+      "US 10": { "footLength": 27 }
+    },
+    "footwear_men": {
+      "US 7": { "footLength": 25.5 },
+      "US 7.5": { "footLength": 26 },
+      "US 8": { "footLength": 26.5 },
+      "US 8.5": { "footLength": 27 },
+      "US 9": { "footLength": 27.5 },
+      "US 9.5": { "footLength": 28 },
+      "US 10": { "footLength": 28.5 },
+      "US 10.5": { "footLength": 29 },
+      "US 11": { "footLength": 29.5 },
+      "US 11.5": { "footLength": 30 },
+      "US 12": { "footLength": 30.5 }
+    }
+  },
+  "Puma": {
+    "women": {
+      "XXS": { "bust": 30, "waist": 24, "hips": 34 },
+      "XS": { "bust": 32, "waist": 26, "hips": 36 },
+      "S": { "bust": 34, "waist": 27, "hips": 37 },
+      "M": { "bust": 36, "waist": 29, "hips": 39 },
+      "L": { "bust": 39, "waist": 32, "hips": 42 },
+      "XL": { "bust": 42, "waist": 35, "hips": 45 },
+      "2XL": { "bust": 45, "waist": 38, "hips": 48 },
+      "3XL": { "bust": 48, "waist": 41, "hips": 51 }
+    },
+    "men": {
+      "XXS": { "bust": 32, "waist": 26 },
+      "XS": { "bust": 34, "waist": 28 },
+      "S": { "bust": 36, "waist": 30 },
+      "M": { "bust": 38, "waist": 32 },
+      "L": { "bust": 40, "waist": 34 },
+      "XL": { "bust": 43, "waist": 37 },
+      "2XL": { "bust": 46, "waist": 40 },
+      "3XL": { "bust": 49, "waist": 43 }
+    },
+    "footwear_women": {
+      "US 5.5": { "footLength": 22 },
+      "US 6": { "footLength": 22.5 },
+      "US 6.5": { "footLength": 23 },
+      "US 7": { "footLength": 23.5 },
+      "US 7.5": { "footLength": 24 },
+      "US 8": { "footLength": 24.5 },
+      "US 8.5": { "footLength": 25 },
+      "US 9": { "footLength": 25.5 }
+    },
+    "footwear_men": {
+      "US 7": { "footLength": 25.5 },
+      "US 7.5": { "footLength": 26 },
+      "US 8": { "footLength": 26.5 },
+      "US 8.5": { "footLength": 27 },
+      "US 9": { "footLength": 27.5 },
+      "US 9.5": { "footLength": 28 },
+      "US 10": { "footLength": 28.5 },
+      "US 10.5": { "footLength": 29 },
+      "US 11": { "footLength": 29.5 }
+    }
+  },
+  "Bonkers Corner": {
+    "unisex": {
+      "XXS": { "bust": 32, "waist": 26 },
+      "XS": { "bust": 34, "waist": 28 },
+      "S": { "bust": 36, "waist": 30 },
+      "M": { "bust": 38, "waist": 32 },
+      "L": { "bust": 40, "waist": 34 },
+      "XL": { "bust": 42, "waist": 36 },
+      "2XL": { "bust": 44, "waist": 38 },
+      "3XL": { "bust": 46, "waist": 40 },
+      "4XL": { "bust": 48, "waist": 42 },
+      "5XL": { "bust": 50, "waist": 44 }
+    }
+  },
+  "FabIndia": {
+      "women": {
+        "XS": { "bust": 32, "waist": 26, "hips": 34 },
+        "S": { "bust": 34, "waist": 28, "hips": 36 },
+        "M": { "bust": 36, "waist": 30, "hips": 38 },
+        "L": { "bust": 38, "waist": 32, "hips": 40 },
+        "XL": { "bust": 40, "waist": 34, "hips": 42 },
+        "2XL": { "bust": 42, "waist": 36, "hips": 44 },
+        "3XL": { "bust": 44, "waist": 38, "hips": 46 }
+    },
+    "men": {
+        "XS": { "bust": 36, "waist": 30 },
+        "S": { "bust": 38, "waist": 32 },
+        "M": { "bust": 40, "waist": 34 },
+        "L": { "bust": 42, "waist": 36 },
+        "XL": { "bust": 44, "waist": 38 },
+        "2XL": { "bust": 46, "waist": 40 },
+        "3XL": { "bust": 48, "waist": 42 }
+    },
+    "footwear_women": {
+        "UK 3": { "footLength": 22 },
+        "UK 4": { "footLength": 23 },
+        "UK 5": { "footLength": 24 },
+        "UK 6": { "footLength": 25 },
+        "UK 7": { "footLength": 26 },
+        "UK 8": { "footLength": 27 }
+    }
+  },
+  "Biba": {
+      "women": {
+        "32": { "bust": 32, "waist": 26, "hips": 34 },
+        "34": { "bust": 34, "waist": 28, "hips": 36 },
+        "36": { "bust": 36, "waist": 30, "hips": 38 },
+        "38": { "bust": 38, "waist": 32, "hips": 40 },
+        "40": { "bust": 40, "waist": 34, "hips": 42 },
+        "42": { "bust": 42, "waist": 36, "hips": 44 },
+        "44": { "bust": 44, "waist": 38, "hips": 46 },
+        "46": { "bust": 46, "waist": 40, "hips": 48 }
+    }
+  },
+  "Myntra": {
+    "women": {
+      "XXS": { "bust": 30, "waist": 24, "hips": 33 },
+      "XS": { "bust": 32, "waist": 26, "hips": 35 },
+      "S": { "bust": 34, "waist": 28, "hips": 37 },
+      "M": { "bust": 36, "waist": 30, "hips": 39 },
+      "L": { "bust": 38, "waist": 32, "hips": 41 },
+      "XL": { "bust": 40, "waist": 34, "hips": 43 },
+      "2XL": { "bust": 43, "waist": 37, "hips": 46 },
+      "3XL": { "bust": 46, "waist": 40, "hips": 49 }
+    },
+    "men": {
+      "XS": { "bust": 36, "waist": 28 },
+      "S": { "bust": 38, "waist": 30 },
+      "M": { "bust": 40, "waist": 32 },
+      "L": { "bust": 42, "waist": 34 },
+      "XL": { "bust": 44, "waist": 36 },
+      "2XL": { "bust": 46, "waist": 38 },
+      "3XL": { "bust": 48, "waist": 40 }
+    },
+    "footwear_women": {
+      "UK 3": { "footLength": 22 },
+      "UK 4": { "footLength": 23 },
+      "UK 5": { "footLength": 24 },
+      "UK 6": { "footLength": 25 },
+      "UK 7": { "footLength": 26 },
+      "UK 8": { "footLength": 27 }
+    },
+    "footwear_men": {
+      "UK 6": { "footLength": 25 },
+      "UK 7": { "footLength": 26 },
+      "UK 8": { "footLength": 27 },
+      "UK 9": { "footLength": 28 },
+      "UK 10": { "footLength": 29 },
+      "UK 11": { "footLength": 30 }
+    }
+  },
+  "Amazon": {
+    "women": {
+        "XXS": { "bust": 30, "waist": 23, "hips": 33 },
+        "XS": { "bust": 32, "waist": 25, "hips": 35 },
+        "S": { "bust": 34, "waist": 27, "hips": 37 },
+        "M": { "bust": 36, "waist": 29, "hips": 39 },
+        "L": { "bust": 39, "waist": 32, "hips": 42 },
+        "XL": { "bust": 42, "waist": 35, "hips": 45 },
+        "2XL": { "bust": 45, "waist": 38, "hips": 48 }
+    },
+    "men": {
+        "XS": { "bust": 35, "waist": 29 },
+        "S": { "bust": 38, "waist": 32 },
+        "M": { "bust": 41, "waist": 35 },
+        "L": { "bust": 44, "waist": 38 },
+        "XL": { "bust": 47, "waist": 41 },
+        "2XL": { "bust": 50, "waist": 44 }
+    },
+    "unisex": {
+      "XS": { "bust": 33, "waist": 27 },
+      "S": { "bust": 36, "waist": 30 },
+      "M": { "bust": 39, "waist": 33 },
+      "L": { "bust": 42, "waist": 36 },
+      "XL": { "bust": 45, "waist": 39 },
+      "2XL": { "bust": 48, "waist": 42 }
+    },
+    "footwear_women": {
+        "US 5": { "footLength": 22 },
+        "US 6": { "footLength": 23 },
+        "US 7": { "footLength": 24 },
+        "US 8": { "footLength": 25 },
+        "US 9": { "footLength": 26 }
+    },
+    "footwear_men": {
+        "US 8": { "footLength": 26 },
+        "US 9": { "footLength": 27 },
+        "US 10": { "footLength": 28 },
+        "US 11": { "footLength": 29 },
+        "US 12": { "footLength": 30 }
+    }
+  },
+  "Amazon.in": {
+    "women": {
+        "XXS": { "bust": 30, "waist": 23, "hips": 33 },
+        "XS": { "bust": 32, "waist": 25, "hips": 35 },
+        "S": { "bust": 34, "waist": 27, "hips": 37 },
+        "M": { "bust": 36, "waist": 29, "hips": 39 },
+        "L": { "bust": 39, "waist": 32, "hips": 42 },
+        "XL": { "bust": 42, "waist": 35, "hips": 45 },
+        "2XL": { "bust": 45, "waist": 38, "hips": 48 }
+    },
+    "men": {
+        "XS": { "bust": 35, "waist": 29 },
+        "S": { "bust": 38, "waist": 32 },
+        "M": { "bust": 41, "waist": 35 },
+        "L": { "bust": 44, "waist": 38 },
+        "XL": { "bust": 47, "waist": 41 },
+        "2XL": { "bust": 50, "waist": 44 }
+    },
+    "unisex": {
+      "XS": { "bust": 33, "waist": 27 },
+      "S": { "bust": 36, "waist": 30 },
+      "M": { "bust": 39, "waist": 33 },
+      "L": { "bust": 42, "waist": 36 },
+      "XL": { "bust": 45, "waist": 39 },
+      "2XL": { "bust": 48, "waist": 42 }
+    },
+    "footwear_women": {
+        "US 5": { "footLength": 22 },
+        "US 6": { "footLength": 23 },
+        "US 7": { "footLength": 24 },
+        "US 8": { "footLength": 25 },
+        "US 9": { "footLength": 26 }
+    },
+    "footwear_men": {
+        "US 8": { "footLength": 26 },
+        "US 9": { "footLength": 27 },
+        "US 10": { "footLength": 28 },
+        "US 11": { "footLength": 29 },
+        "US 12": { "footLength": 30 }
+    }
+  },
+  "Meesho": {
+    "women": {
+      "XS": { "bust": 32, "waist": 26, "hips": 34 },
+      "S": { "bust": 34, "waist": 28, "hips": 36 },
+      "M": { "bust": 36, "waist": 30, "hips": 38 },
+      "L": { "bust": 38, "waist": 32, "hips": 40 },
+      "XL": { "bust": 40, "waist": 34, "hips": 42 },
+      "XXL": { "bust": 42, "waist": 36, "hips": 44 }
+    }
+  },
+  "Littlebox": {
+     "women": {
+      "XS": { "bust": 32, "waist": 24 },
+      "S": { "bust": 34, "waist": 26 },
+      "M": { "bust": 36, "waist": 28 },
+      "L": { "bust": 38, "waist": 30 },
+      "XL": { "bust": 40, "waist": 32 }
+    }
+  },
+  "Littlebox India": {
+     "women": {
+      "XS": { "bust": 32, "waist": 24 },
+      "S": { "bust": 34, "waist": 26 },
+      "M": { "bust": 36, "waist": 28 },
+      "L": { "bust": 38, "waist": 30 },
+      "XL": { "bust": 40, "waist": 32 }
+    }
+  },
+  "Savana": {
+    "women": {
+      "XS": { "bust": 32, "waist": 26, "hips": 35 },
+      "S": { "bust": 34, "waist": 28, "hips": 37 },
+      "M": { "bust": 36, "waist": 30, "hips": 39 },
+      "L": { "bust": 38, "waist": 32, "hips": 41 },
+      "XL": { "bust": 40, "waist": 34, "hips": 43 }
+    }
+  },
+  "Nykaa": {
+    "women": {
+      "XS": { "bust": 32, "waist": 26, "hips": 34 },
+      "S": { "bust": 34, "waist": 28, "hips": 36 },
+      "M": { "bust": 36, "waist": 30, "hips": 38 },
+      "L": { "bust": 38, "waist": 32, "hips": 40 },
+      "XL": { "bust": 40, "waist": 34, "hips": 42 }
+    },
+     "footwear_women": {
+      "UK 3": { "footLength": 22.5 },
+      "UK 4": { "footLength": 23.5 },
+      "UK 5": { "footLength": 24.5 },
+      "UK 6": { "footLength": 25.5 },
+      "UK 7": { "footLength": 26.5 }
+    }
+  },
+  "Ajio": {
+    "women": {
+      "XS": { "bust": 32, "waist": 27, "hips": 35 },
+      "S": { "bust": 34, "waist": 29, "hips": 37 },
+      "M": { "bust": 36, "waist": 31, "hips": 39 },
+      "L": { "bust": 38, "waist": 33, "hips": 41 },
+      "XL": { "bust": 40, "waist": 35, "hips": 43 }
+    },
+    "men": {
+      "XS": { "bust": 36, "waist": 30 },
+      "S": { "bust": 38, "waist": 32 },
+      "M": { "bust": 40, "waist": 34 },
+      "L": { "bust": 42, "waist": 36 },
+      "XL": { "bust": 44, "waist": 38 }
+    },
+    "footwear_women": {
+        "UK 3": { "footLength": 22 },
+        "UK 4": { "footLength": 23 },
+        "UK 5": { "footLength": 24 },
+        "UK 6": { "footLength": 25 },
+        "UK 7": { "footLength": 26 }
+    },
+     "footwear_men": {
+      "UK 7": { "footLength": 26 },
+      "UK 8": { "footLength": 27 },
+      "UK 9": { "footLength": 28 },
+      "UK 10": { "footLength": 29 },
+      "UK 11": { "footLength": 30 }
+    }
+  },
+  "AJIO.com": {
+    "women": {
+      "XS": { "bust": 32, "waist": 27, "hips": 35 },
+      "S": { "bust": 34, "waist": 29, "hips": 37 },
+      "M": { "bust": 36, "waist": 31, "hips": 39 },
+      "L": { "bust": 38, "waist": 33, "hips": 41 },
+      "XL": { "bust": 40, "waist": 35, "hips": 43 }
+    },
+    "men": {
+      "XS": { "bust": 36, "waist": 30 },
+      "S": { "bust": 38, "waist": 32 },
+      "M": { "bust": 40, "waist": 34 },
+      "L": { "bust": 42, "waist": 36 },
+      "XL": { "bust": 44, "waist": 38 }
+    },
+    "footwear_women": {
+        "UK 3": { "footLength": 22 },
+        "UK 4": { "footLength": 23 },
+        "UK 5": { "footLength": 24 },
+        "UK 6": { "footLength": 25 },
+        "UK 7": { "footLength": 26 }
+    },
+     "footwear_men": {
+      "UK 7": { "footLength": 26 },
+      "UK 8": { "footLength": 27 },
+      "UK 9": { "footLength": 28 },
+      "UK 10": { "footLength": 29 },
+      "UK 11": { "footLength": 30 }
+    }
+  },
+  "Tata CLiQ Fashion": {
+     "women": {
+      "XS": { "bust": 31, "waist": 25, "hips": 34 },
+      "S": { "bust": 33, "waist": 27, "hips": 36 },
+      "M": { "bust": 35, "waist": 29, "hips": 38 },
+      "L": { "bust": 37, "waist": 31, "hips": 40 },
+      "XL": { "bust": 39, "waist": 33, "hips": 42 }
+    },
+     "men": {
+      "S": { "bust": 38, "waist": 32 },
+      "M": { "bust": 40, "waist": 34 },
+      "L": { "bust": 42, "waist": 36 },
+      "XL": { "bust": 44, "waist": 38 },
+      "XXL": { "bust": 46, "waist": 40 }
+    },
+    "footwear_women": {
+        "UK 3": { "footLength": 22 },
+        "UK 4": { "footLength": 23 },
+        "UK 5": { "footLength": 24 },
+        "UK 6": { "footLength": 25 },
+        "UK 7": { "footLength": 26 }
+    },
+    "footwear_men": {
+        "UK 7": { "footLength": 26 },
+        "UK 8": { "footLength": 27 },
+        "UK 9": { "footLength": 28 },
+        "UK 10": { "footLength": 29 },
+        "UK 11": { "footLength": 30 }
+    }
+  },
+  "Flipkart": {
+    "women": {
+      "XXS": { "bust": 30, "waist": 24, "hips": 32 },
+      "XS": { "bust": 32, "waist": 26, "hips": 34 },
+      "S": { "bust": 34, "waist": 28, "hips": 36 },
+      "M": { "bust": 36, "waist": 30, "hips": 38 },
+      "L": { "bust": 38, "waist": 32, "hips": 40 },
+      "XL": { "bust": 41, "waist": 35, "hips": 43 },
+      "XXL": { "bust": 44, "waist": 38, "hips": 46 },
+      "3XL": { "bust": 47, "waist": 41, "hips": 49 }
+    },
+    "men": {
+      "XS": { "bust": 36, "waist": 28 },
+      "S": { "bust": 38, "waist": 30 },
+      "M": { "bust": 40, "waist": 32 },
+      "L": { "bust": 42, "waist": 34 },
+      "XL": { "bust": 44, "waist": 36 },
+      "XXL": { "bust": 46, "waist": 38 },
+      "3XL": { "bust": 48, "waist": 40 }
+    },
+    "footwear_women": {
+      "UK 3": { "footLength": 22 },
+      "UK 4": { "footLength": 23 },
+      "UK 5": { "footLength": 24 },
+      "UK 6": { "footLength": 25 },
+      "UK 7": { "footLength": 26 },
+      "UK 8": { "footLength": 27 }
+    },
+    "footwear_men": {
+      "UK 6": { "footLength": 25 },
+      "UK 7": { "footLength": 26 },
+      "UK 8": { "footLength": 27 },
+      "UK 9": { "footLength": 28 },
+      "UK 10": { "footLength": 29 },
+      "UK 11": { "footLength": 30 },
+      "UK 12": { "footLength": 31 }
+    }
+  },
+   "Nike": {
+    "women": {
+      "XXS": { "bust": 29.5, "waist": 23.5, "hips": 32.5 },
+      "XS": { "bust": 32.5, "waist": 26, "hips": 35.5 },
+      "S": { "bust": 35.5, "waist": 29, "hips": 38.5 },
+      "M": { "bust": 38.5, "waist": 32, "hips": 41.5 },
+      "L": { "bust": 41.5, "waist": 35, "hips": 44.5 },
+      "XL": { "bust": 45, "waist": 38.5, "hips": 47.5 },
+      "2XL": { "bust": 48.5, "waist": 42, "hips": 50.5 },
+      "3XL": { "bust": 52, "waist": 45.5, "hips": 53.5 }
+    },
+    "men": {
+      "XS": { "bust": 35, "waist": 29 },
+      "S": { "bust": 37.5, "waist": 32 },
+      "M": { "bust": 40.5, "waist": 35 },
+      "L": { "bust": 44, "waist": 38 },
+      "XL": { "bust": 48.5, "waist": 43 },
+      "2XL": { "bust": 53.5, "waist": 47.5 },
+      "3XL": { "bust": 58, "waist": 52.5 }
+    },
+    "footwear_women": {
+      "US 5": { "footLength": 22 },
+      "US 5.5": { "footLength": 22.5 },
+      "US 6": { "footLength": 23 },
+      "US 6.5": { "footLength": 23.5 },
+      "US 7": { "footLength": 24 },
+      "US 7.5": { "footLength": 24.5 },
+      "US 8": { "footLength": 25 },
+      "US 8.5": { "footLength": 25.5 },
+      "US 9": { "footLength": 26 },
+      "US 9.5": { "footLength": 26.5 },
+      "US 10": { "footLength": 27 }
+    },
+    "footwear_men": {
+      "US 7": { "footLength": 25 },
+      "US 7.5": { "footLength": 25.5 },
+      "US 8": { "footLength": 26 },
+      "US 8.5": { "footLength": 26.5 },
+      "US 9": { "footLength": 27 },
+      "US 9.5": { "footLength": 27.5 },
+      "US 10": { "footLength": 28 },
+      "US 10.5": { "footLength": 28.5 },
+      "US 11": { "footLength": 29 },
+      "US 11.5": { "footLength": 29.5 },
+      "US 12": { "footLength": 30 }
+    }
+  },
+  "Bata": {
+    "footwear_women": {
+      "UK 3": { "footLength": 22 },
+      "UK 4": { "footLength": 23 },
+      "UK 5": { "footLength": 24 },
+      "UK 6": { "footLength": 25 },
+      "UK 7": { "footLength": 26 },
+      "UK 8": { "footLength": 27 }
+    },
+    "footwear_men": {
+      "UK 6": { "footLength": 25 },
+      "UK 7": { "footLength": 26 },
+      "UK 8": { "footLength": 27 },
+      "UK 9": { "footLength": 28 },
+      "UK 10": { "footLength": 29 },
+      "UK 11": { "footLength": 30 },
+      "UK 12": { "footLength": 31 }
+    }
+  },
+  "ASICS": {
+    "women": {
+        "XS": { "bust": 31, "waist": 24, "hips": 34 },
+        "S": { "bust": 33, "waist": 26, "hips": 36 },
+        "M": { "bust": 35, "waist": 28, "hips": 38 },
+        "L": { "bust": 37, "waist": 30, "hips": 40 },
+        "XL": { "bust": 39, "waist": 32, "hips": 42 }
+    },
+    "men": {
+        "XS": { "bust": 33, "waist": 27 },
+        "S": { "bust": 36, "waist": 30 },
+        "M": { "bust": 39, "waist": 33 },
+        "L": { "bust": 42, "waist": 36 },
+        "XL": { "bust": 45, "waist": 39 }
+    },
+    "footwear_women": {
+      "US 5": { "footLength": 22 },
+      "US 6": { "footLength": 23 },
+      "US 7": { "footLength": 24 },
+      "US 8": { "footLength": 25 },
+      "US 9": { "footLength": 26 },
+      "US 10": { "footLength": 27 }
+    },
+    "footwear_men": {
+      "US 7": { "footLength": 25 },
+      "US 8": { "footLength": 26 },
+      "US 9": { "footLength": 27 },
+      "US 10": { "footLength": 28 },
+      "US 11": { "footLength": 29 },
+      "US 12": { "footLength": 30 }
+    }
+  }
+}
